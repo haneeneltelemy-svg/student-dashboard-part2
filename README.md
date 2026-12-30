@@ -15,3 +15,4 @@ https://haneeneltelemy-svg.github.io/student-dashboard-part2/
 
 ## Run Instructions
 Open with VS Code Live Server.
+![Dashboard Screenshot](Screenshot%202026-12-30%20224854.png)
