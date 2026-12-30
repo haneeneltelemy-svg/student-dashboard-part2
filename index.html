@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="top-bar">
+    <h1>Student Dashboard</h1>
+    <div class="controls">
+      <button id="themeBtn">Switch to light</button>
+      <button id="forgetBtn">Forget me</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Offline Banner -->
+    <div id="offlineBanner" class="banner" hidden>
+      You are offline. Changes are still saved on this device.
+    </div>
+
+    <!-- Greeting & Name -->
+    <section class="card">
+      <h2 id="greeting">Welcome, student!</h2>
+      <div class="name-row">
+        <input type="text" id="nameInput" placeholder="Enter your name..." />
+        <button id="saveNameBtn">Save name</button>
+      </div>
+    </section>
+
+    <!-- Live Clock -->
+    <section class="card">
+      <h2>Live Info</h2>
+      <p id="clock" class="clock">--:--:--</p>
+    </section>
+
+    <!-- Tasks -->
+    <section class="card">
+      <h2>Upcoming Tasks</h2>
+      <div class="task-row">
+        <input type="text" id="taskInput" placeholder="Add a new task..." />
+        <button id="addTaskBtn">Add</button>
+      </div>
+
+      <div class="filters">
+        <button class="filter-btn" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="pending">Pending</button>
+        <button class="filter-btn" data-filter="done">Done</button>
+      </div>
+
+      <ul id="taskList" class="task-list"></ul>
+      <p id="emptyMessage" class="empty" hidden>No tasks yet.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
