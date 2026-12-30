@@ -1,3 +1,4 @@
+// Live clock and offline banner events
 // URL filter updated with replaceState
 // Safe loadJSON and saveJSON helpers
 // Tasks feature uses localStorage JSON
