@@ -1,3 +1,6 @@
+// Theme follows device setting on first visit
+// Theme and name feature implemented
+// Saved user preference in localStorage
 const THEME_KEY = "student-dashboard:theme";
 const NAME_KEY = "student-dashboard:name";
 const TASKS_KEY = "student-dashboard:tasks";
